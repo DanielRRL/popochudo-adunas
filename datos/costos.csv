@@ -1,0 +1,10 @@
+concepto,valor_min,valor_max,unidad,fuente,fecha,notas
+Demora/demurrage,160,230,USD/día,Navieras/terminales,2026-12-03,Después de días libres; validar por naviera
+Bodegaje,,,COP/día,Terminal,2026-12-03,Varía por contenedor/tonelada; pendiente
+Segunda inspección,,,COP/evento,Entidad/terminal,2026-12-03,Pendiente
+Hora analista,30000,50000,COP/hora,Entrevistas/nómina,2026-12-03,Hipótesis a calibrar
+Reclamo,200000,1000000,COP/evento,Entrevistas,2026-12-03,Hipótesis a calibrar
+Setup,2500000,2500000,COP,Levante,2026-12-03,Precio sin IVA
+Plan N2,1800000,1800000,COP/mes,Levante,2026-12-03,Precio sin IVA
+Plan N1,3200000,3200000,COP/mes,Levante,2026-12-03,Precio sin IVA
+Excedente,6000,6000,COP/operación,Levante,2026-12-03,Precio sin IVA
