@@ -36,6 +36,12 @@ No es un ERP aduanero. No es un motor de declaraciones. No es un BPO. No toca SY
 
 ---
 
+## Alcance del repositorio
+
+Este repositorio contiene únicamente el expediente de **Levante**: tesis, mercado, producto, precios, costos, cotización, go-to-market y validación. No incluye exploraciones de otros sectores ni proyectos anteriores.
+
+---
+
 ## Veredicto en una línea
 
 > **GO condicional con contactos en puerto:** la tesis es correcta, pero solo se construye si consigues **3 pilotos y 1 agencia ancla en 30–45 días**.  
@@ -145,3 +151,4 @@ Ver [07-go-to-market-buenaventura.md](07-go-to-market-buenaventura.md).
 | Fecha | Cambio |
 |---|---|
 | 2026-12-03 | Se crea la tesis Levante con costos/ROI, cotización y plantillas de datos. |
+| 2026-12-03 | Se deja el repositorio con el alcance exclusivo de Levante. |
